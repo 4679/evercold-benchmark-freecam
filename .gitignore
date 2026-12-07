@@ -1,3 +1,4 @@
 /target
 *.pdb
 freecam.log
+/evercold-benchmark-freecam-v*.zip
